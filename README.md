@@ -41,7 +41,7 @@ Nakon instalacije se **odjavite i prijavite ponovo** (ili pokrenite `newgrp dock
 ## 2. Preuzmite bot na server
 
 ```bash
-git clone <URL-REPO> discord-filter-bot
+git clone https://github.com/Mihael-Koic/Anti-Bot.git discord-filter-bot
 cd discord-filter-bot
 ```
 
